@@ -6,9 +6,9 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <title>Portfolio cá nhân của Nguyễn Đoàn Phương Duyên</title>
     <script>
-        if (!window.location.search.includes('v=29')) {
+        if (!window.location.search.includes('v=30')) {
             const sep = window.location.search ? '&' : '?';
-            window.location.replace(window.location.pathname + window.location.search + sep + 'v=29' + window.location.hash);
+            window.location.replace(window.location.pathname + window.location.search + sep + 'v=30' + window.location.hash);
         }
     </script>
     <style>
@@ -218,6 +218,40 @@
         }
 
         .intro-box { text-align: center; max-width: 720px; margin: 0 auto; }
+        .hello-visual {
+            max-width: 440px;
+            margin: 0 auto 20px;
+            border-radius: 18px;
+            padding: 18px 20px;
+            background: linear-gradient(135deg, #f0fdfa 0%, #fff7ed 100%);
+            border: 2px solid #99f6e4;
+            box-shadow: 0 10px 24px rgba(15, 118, 110, 0.12);
+        }
+        .hello-sticker-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+        .hello-badge {
+            background: linear-gradient(135deg, #0f766e, #ea580c);
+            color: #ffffff;
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.84rem;
+            font-weight: 800;
+            letter-spacing: 0.3px;
+        }
+        .hello-icons {
+            font-size: 1.85rem;
+            line-height: 1.2;
+        }
+        .hello-caption {
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: #115e59;
+        }
         .intro-box h2 {
             color: var(--primary);
             font-size: 1.95rem;
@@ -443,6 +477,13 @@
             <p>Hồ sơ cá nhân tổng hợp định hướng Quân y, tư duy môn Toán và sự khéo léo từ sở thích nấu ăn của lớp 12C1</p>
         </div>
         <div class="intro-box">
+            <div class="hello-visual" aria-label="Minh họa chào hỏi của Phương Duyên">
+                <div class="hello-sticker-row">
+                    <span class="hello-badge">HELLO 12C1</span>
+                    <div class="hello-icons">👋 🩺 🍳 📐</div>
+                </div>
+                <div class="hello-caption">Phương Duyên • Quân y • Môn Toán • Nấu ăn</div>
+            </div>
             <h2>Xin chào! Tôi là Phương Duyên</h2>
             <p>Tôi là học sinh lớp 12C1 với ước mơ theo đuổi ngành Quân y, môn học yêu thích là môn Toán và sở thích nấu ăn chăm sóc gia đình, bạn bè.</p>
 
@@ -609,8 +650,7 @@
 
     <footer id="contact">
         <p><strong>Nguyễn Đoàn Phương Duyên</strong> • Lớp 12C1 (2026 - 2027)</p>
-        <p class="sub">Email: nguyendoanphuongduyen
-            @gmail.com | Ước mơ: Quân y • Môn yêu thích: Môn Toán • Sở thích: Nấu ăn</p>
+        <p class="sub">Email: nguyendoanphuongduyen12c1@gmail.com | Ước mơ: Quân y • Môn yêu thích: Môn Toán • Sở thích: Nấu ăn</p>
     </footer>
 
     <script>
