@@ -6,9 +6,9 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <title>Portfolio cá nhân của Nguyễn Đoàn Phương Duyên</title>
     <script>
-        if (!window.location.search.includes('v=30')) {
+        if (!window.location.search.includes('v=31')) {
             const sep = window.location.search ? '&' : '?';
-            window.location.replace(window.location.pathname + window.location.search + sep + 'v=30' + window.location.hash);
+            window.location.replace(window.location.pathname + window.location.search + sep + 'v=31' + window.location.hash);
         }
     </script>
     <style>
@@ -219,36 +219,36 @@
 
         .intro-box { text-align: center; max-width: 720px; margin: 0 auto; }
         .hello-visual {
-            max-width: 440px;
+            max-width: 340px;
             margin: 0 auto 20px;
             border-radius: 18px;
-            padding: 18px 20px;
+            padding: 14px;
             background: linear-gradient(135deg, #f0fdfa 0%, #fff7ed 100%);
             border: 2px solid #99f6e4;
             box-shadow: 0 10px 24px rgba(15, 118, 110, 0.12);
         }
-        .hello-sticker-row {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 12px;
-            margin-bottom: 10px;
-        }
         .hello-badge {
+            display: inline-block;
             background: linear-gradient(135deg, #0f766e, #ea580c);
             color: #ffffff;
-            padding: 6px 14px;
+            padding: 5px 14px;
             border-radius: 999px;
-            font-size: 0.84rem;
+            font-size: 0.8rem;
             font-weight: 800;
             letter-spacing: 0.3px;
+            margin-bottom: 10px;
         }
-        .hello-icons {
-            font-size: 1.85rem;
-            line-height: 1.2;
+        .hello-img {
+            width: 100%;
+            max-height: 240px;
+            object-fit: contain;
+            border-radius: 12px;
+            background: #ffffff;
+            display: block;
+            margin: 0 auto 8px;
         }
         .hello-caption {
-            font-size: 0.92rem;
+            font-size: 0.9rem;
             font-weight: 700;
             color: #115e59;
         }
@@ -477,11 +477,15 @@
             <p>Hồ sơ cá nhân tổng hợp định hướng Quân y, tư duy môn Toán và sự khéo léo từ sở thích nấu ăn của lớp 12C1</p>
         </div>
         <div class="intro-box">
-            <div class="hello-visual" aria-label="Minh họa chào hỏi của Phương Duyên">
-                <div class="hello-sticker-row">
-                    <span class="hello-badge">HELLO 12C1</span>
-                    <div class="hello-icons">👋 🩺 🍳 📐</div>
-                </div>
+            <div class="hello-visual">
+                <span class="hello-badge">HELLO 12C1</span>
+                <img
+                    id="helloImg"
+                    class="hello-img"
+                    src="hello-duyen.png"
+                    alt="Hình chào hỏi của Nguyễn Đoàn Phương Duyên"
+                    onerror="this.src='data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22320%22 height=%22200%22 viewBox=%220 0 320 200%22><rect width=%22320%22 height=%22200%22 rx=%2216%22 fill=%22%23f0fdfa%22/><circle cx=%22120%22 cy=%22108%22 r=%2246%22 fill=%22%23d97706%22/><circle cx=%2292%22 cy=%2270%22 r=%2214%22 fill=%22%23b45309%22/><circle cx=%22148%22 cy=%2270%22 r=%2214%22 fill=%22%23b45309%22/><circle cx=%22106%22 cy=%22104%22 r=%225%22 fill=%22%231e293b%22/><circle cx=%22134%22 cy=%22104%22 r=%225%22 fill=%22%231e293b%22/><path d=%22M112 120 Q120 128 128 120%22 stroke=%22%231e293b%22 stroke-width=%223%22 fill=%22none%22 stroke-linecap=%22round%22/><circle cx=%22205%22 cy=%22104%22 r=%2244%22 fill=%22%23ffffff%22 stroke=%22%23cbd5e1%22 stroke-width=%223%22/><circle cx=%22178%22 cy=%2268%22 r=%2213%22 fill=%22%231e293b%22/><circle cx=%22232%22 cy=%2268%22 r=%2213%22 fill=%22%231e293b%22/><circle cx=%22192%22 cy=%22100%22 r=%225%22 fill=%22%231e293b%22/><circle cx=%22218%22 cy=%22100%22 r=%225%22 fill=%22%231e293b%22/><path d=%22M198 116 Q205 123 212 116%22 stroke=%22%231e293b%22 stroke-width=%223%22 fill=%22none%22 stroke-linecap=%22round%22/><text x=%22160%22 y=%22182%22 text-anchor=%22middle%22 font-family=%22Segoe UI,sans-serif%22 font-size=%2215%22 font-weight=%22700%22 fill=%22%230f766e%22>Xin chào • Phương Duyên 12C1</text></svg>')"
+                >
                 <div class="hello-caption">Phương Duyên • Quân y • Môn Toán • Nấu ăn</div>
             </div>
             <h2>Xin chào! Tôi là Phương Duyên</h2>
